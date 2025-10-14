@@ -66,6 +66,19 @@ def inorder(r):
         print(visited.pop())
 
 #løsning1
+'''
+The Approach:
+
+1.First visit (node not in passed):
+-Push node back onto stack
+-Push left child (to be processed first)
+-Mark node as passed
+
+2.Second visit (node in passed):
+-Left subtree is done
+-Visit/print the node
+-Push right child for processing
+'''
 def inorder1(root):
     if root is None:
         return
